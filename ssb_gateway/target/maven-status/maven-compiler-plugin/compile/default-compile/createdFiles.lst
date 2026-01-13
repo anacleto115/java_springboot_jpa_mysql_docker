@@ -1,0 +1,4 @@
+com\example\Ssb_gatewayApplication.class
+ssb_gateway\Implementations\ApisService.class
+ssb_gateway\Implementations\TokenService.class
+ssb_gateway\Core\Configuration.class

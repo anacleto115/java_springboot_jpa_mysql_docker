@@ -1,1 +1,8 @@
-# java_springboot_jpa_mysql_docker
+© 2026 [Andres Felipe Albanes/Owner]
+
+* Java
+* SpringBoot
+* Dependency Injection
+* JPA
+* MySQL
+* Docker
